@@ -1,4 +1,4 @@
-Welcome to the grbl-Status-light-tower-M5-Atom-Matrix wiki!
+Welcome to the grbl-Status-light-tower-M5-Atom-Matrix wiki! I will write detailed instructions in the next few days. 
 # Hardware
 ## Board
 ## Connection
@@ -7,7 +7,15 @@ Welcome to the grbl-Status-light-tower-M5-Atom-Matrix wiki!
 ## Display
 ## Light Tower
 
+# Status:
+Idle
+Run
+Jog
+Homing
+Hold
+Alarm
+Door
+Sleep
 
-The instructions here are up-to-date until the end of 02/2023.
 
 
