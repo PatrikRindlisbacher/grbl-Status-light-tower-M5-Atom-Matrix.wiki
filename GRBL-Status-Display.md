@@ -2,8 +2,12 @@ Welcome to the grbl-Status-light-tower-M5-Atom-Matrix wiki! I will write detaile
 # Hardware
 ## Board
 The board used is M5-Atom Matrix from M5Stack.
-## Connection
+## Connection UART
 The connection can be made with a grove cable.
+
+## Connection Light Tower
+A circuit proposal will be forthcoming.
+
 # Function
 ## Display
 ## Light Tower
