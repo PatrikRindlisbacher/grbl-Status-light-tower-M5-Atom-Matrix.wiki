@@ -4,15 +4,15 @@ Welcome to the grbl-Status-light-tower-M5-Atom-Matrix wiki! I will write detaile
 # configuration of the pins
 grbl_hub_local_config.h  
 struct grbl_hub_pin_config_t {                                  
-    int8_t pin_RXD_Uart_to_cnc = 26;  
-    int8_t pin_TXD_Uart_to_cnc = 32;  
-    int8_t pin_Spindle_ON_Info_Output = 0;  
-    int8_t pin_MIST_ON_Info_Output = 0;  
-    int8_t pin_FLOOD_ON_Info_Output = 0;  
-    int8_t pin_Light_Tower_red = 19;  
-    int8_t pin_Light_Tower_orange = 23;  
-    int8_t pin_Light_Tower_green = 33;  
- } grbl_hub_config ;  
+> int8_t pin_RXD_Uart_to_cnc = 26;  
+> int8_t pin_TXD_Uart_to_cnc = 32;  
+> int8_t pin_Spindle_ON_Info_Output = 0;  
+> int8_t pin_MIST_ON_Info_Output = 0;  
+> int8_t pin_FLOOD_ON_Info_Output = 0;  
+> int8_t pin_Light_Tower_red = 19;  
+> int8_t pin_Light_Tower_orange = 23;  
+> int8_t pin_Light_Tower_green = 33;  
+} grbl_hub_config ;  
 
 # Hardware
 ## Board
